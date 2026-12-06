@@ -1,7 +1,7 @@
 <div align="center">
   <h1>MLOps for Data Scientists</h1>
   <h3>From "it works in my notebook" to "it runs reliably in production," in five parts.</h3>
-  <p>A free, hands-on MLOps course for data scientists. Five parts with working code: project structure with uv, model serving with FastAPI + Docker, experiment tracking with MLflow, CI/CD with GitHub Actions, and model monitoring with Evidently.</p>
+  <p>A free, hands-on MLOps mini course for data scientists. Five parts with working code: project structure with uv, model serving with FastAPI + Docker, experiment tracking with MLflow, CI/CD with GitHub Actions, and model monitoring with Evidently.</p>
 </div>
 
 <p align="center">
@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/Docker-container-blue.svg" alt="Docker">
   <img src="https://img.shields.io/badge/MLflow-tracking%20%2B%20registry-orange.svg" alt="MLflow">
   <img src="https://img.shields.io/badge/GitHub%20Actions-CI%2FCD-black.svg" alt="GitHub Actions">
-  <img src="https://img.shields.io/badge/Course-Free%2C%205%20parts-brightgreen.svg" alt="Free, 5 parts">
+  <img src="https://img.shields.io/badge/Mini%20course-Free%2C%205%20parts-brightgreen.svg" alt="Free, 5 parts">
 </p>
 
 <p align="center">
