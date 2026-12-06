@@ -17,32 +17,32 @@
   <img src="static/course-architecture.png" alt="MLOps for Data Scientists, a free mini course in 5 parts. Architecture: a structured ML project on your laptop logs training runs to an MLflow model registry, a GitHub Actions CI/CD pipeline tests, builds and deploys a container image, a FastAPI prediction service runs in production, and an Evidently drift report feeds back into retraining or rolling back the champion model. Solid boxes are built in the course, dashed ones are the production step the lessons explain." width="900">
 </p>
 
-## About this course
+## 📖 About this course
 
 Building a model is the part most data scientists already know how to do. What's harder to learn is everything around it: how the model gets served, how it gets deployed, and how you know when it has stopped working.
 
 The job market now asks for that side of the work. Across 9k+ data scientist job postings from 2025 to 2026, 45% ask for production skills. Most ML courses stop at the trained model, and most MLOps content was built for engineers.
 
-That gap is why [I](#about-the-author) built this mini course. Its five parts pick up where the model ends: structuring the project, serving it, tracking runs, automating deploys, and watching it once real traffic hits. Each part has a written lesson and working code in this repo. Read the lesson, then run the code for that part.
+That gap is why [I](#-about-the-author) built this mini course. Its five parts pick up where the model ends: structuring the project, serving it, tracking runs, automating deploys, and watching it once real traffic hits. Each part has a written lesson and working code in this repo. Read the lesson, then run the code for that part.
 
-## Who this is for
+## 🎯 Who this is for
 
 - You can train a solid model, but you freeze the moment someone says "now ship it."
 - You want to get models out of the notebook the right way, into something another system can actually call.
 - You keep hearing "MLOps," "Docker," "CI/CD," and "drift," and want to see how they fit together, with the code to match.
 - You want the part of the job that makes you harder to replace: owning the model past the deploy step.
 
-## Course path
+## 🗺️ Course path
 
 | Part | Topic | Lesson | Code |
 |------|-------|--------|------|
-| [**Part 1**](#part-1-ml-project-structure-with-uv) | ML project structure and environments with uv | [Notebooks Don't Ship: How to Structure Your ML Project So It Can Reach Production](https://futureproofds.com/blog/mlops-for-data-scientists/1-notebooks-dont-ship?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=mlops_for_data_scientists) | [part-1-project-structure](part-1-project-structure) |
-| [**Part 2**](#part-2-model-serving-with-fastapi--docker) | Model serving with FastAPI + Docker | [How to Actually Ship Your Model: FastAPI + Docker for Data Scientists](https://futureproofds.com/blog/mlops-for-data-scientists/2-ship-with-fastapi-docker?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=mlops_for_data_scientists) | [part-2-fastapi-docker](part-2-fastapi-docker) |
-| [**Part 3**](#part-3-experiment-tracking-and-model-registry-with-mlflow) | Experiment tracking and model registry with MLflow | [Your Future Self Needs to Reproduce This: Experiment Tracking with MLflow](https://futureproofds.com/blog/mlops-for-data-scientists/3-experiment-tracking-mlflow?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=mlops_for_data_scientists) | [part-3-mlflow](part-3-mlflow) |
-| [**Part 4**](#part-4-cicd-for-machine-learning-with-github-actions) | CI/CD for machine learning with GitHub Actions | [Deployment Isn't a Moment, It's a Pipeline: Automating Your ML Rollouts](https://futureproofds.com/blog/mlops-for-data-scientists/4-cicd-for-ml?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=mlops_for_data_scientists) | [part-4-cicd](part-4-cicd) |
-| [**Part 5**](#part-5-model-monitoring-and-data-drift-detection) | Model monitoring and data drift with Evidently | [How to Know If Your Deployed Model Is Actually Still Working](https://futureproofds.com/blog/mlops-for-data-scientists/5-monitoring-in-production?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=mlops_for_data_scientists) | [part-5-monitoring](part-5-monitoring) |
+| [**Part 1**](#-part-1-ml-project-structure-with-uv) | ML project structure and environments with uv | [Notebooks Don't Ship: How to Structure Your ML Project So It Can Reach Production](https://futureproofds.com/blog/mlops-for-data-scientists/1-notebooks-dont-ship?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=mlops_for_data_scientists) | [part-1-project-structure](part-1-project-structure) |
+| [**Part 2**](#-part-2-model-serving-with-fastapi--docker) | Model serving with FastAPI + Docker | [How to Actually Ship Your Model: FastAPI + Docker for Data Scientists](https://futureproofds.com/blog/mlops-for-data-scientists/2-ship-with-fastapi-docker?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=mlops_for_data_scientists) | [part-2-fastapi-docker](part-2-fastapi-docker) |
+| [**Part 3**](#-part-3-experiment-tracking-and-model-registry-with-mlflow) | Experiment tracking and model registry with MLflow | [Your Future Self Needs to Reproduce This: Experiment Tracking with MLflow](https://futureproofds.com/blog/mlops-for-data-scientists/3-experiment-tracking-mlflow?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=mlops_for_data_scientists) | [part-3-mlflow](part-3-mlflow) |
+| [**Part 4**](#-part-4-cicd-for-machine-learning-with-github-actions) | CI/CD for machine learning with GitHub Actions | [Deployment Isn't a Moment, It's a Pipeline: Automating Your ML Rollouts](https://futureproofds.com/blog/mlops-for-data-scientists/4-cicd-for-ml?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=mlops_for_data_scientists) | [part-4-cicd](part-4-cicd) |
+| [**Part 5**](#-part-5-model-monitoring-and-data-drift-detection) | Model monitoring and data drift with Evidently | [How to Know If Your Deployed Model Is Actually Still Working](https://futureproofds.com/blog/mlops-for-data-scientists/5-monitoring-in-production?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=mlops_for_data_scientists) | [part-5-monitoring](part-5-monitoring) |
 
-## Quick start
+## 🚀 Quick start
 
 ### Prerequisites
 
@@ -69,7 +69,7 @@ Each part is its own small project with its own `pyproject.toml` and `uv.lock`. 
 
 ---
 
-## Part 1: ML project structure with uv
+## 📁 Part 1: ML project structure with uv
 
 **Start here.** Why notebooks stall at the prototype line, and the scripts-first structure, locked dependencies, and isolated environment (uv) that make a project reproducible anywhere.
 
@@ -100,7 +100,7 @@ uv run ruff check .
 
 ---
 
-## Part 2: Model serving with FastAPI + Docker
+## 🚢 Part 2: Model serving with FastAPI + Docker
 
 **Building on Part 1's structure:** wrap your model in a FastAPI service and package it with Docker so it runs the same on a server as on your laptop.
 
@@ -134,7 +134,7 @@ uv run client/call_predict.py
 
 ---
 
-## Part 3: Experiment tracking and model registry with MLflow
+## 🧪 Part 3: Experiment tracking and model registry with MLflow
 
 **Building on Part 2's model:** track every run with MLflow and use the model registry to promote or roll back versions without touching your service code.
 
@@ -168,7 +168,7 @@ uv run scripts/predict.py
 
 ---
 
-## Part 4: CI/CD for machine learning with GitHub Actions
+## ⚙️ Part 4: CI/CD for machine learning with GitHub Actions
 
 **Building on Parts 2 and 3:** build a CI/CD pipeline with GitHub Actions that tests, builds, and deploys automatically, even when a new model is promoted.
 
@@ -200,7 +200,7 @@ uv run --all-extras pytest
 
 ---
 
-## Part 5: Model monitoring and data drift detection
+## 📊 Part 5: Model monitoring and data drift detection
 
 **Building on everything so far:** the four layers of monitoring, data-vs-model drift detection with Evidently, and how to retrain or roll back when quality slips.
 
@@ -225,7 +225,7 @@ uv run --all-extras pytest
 
 ---
 
-## Reference
+## 🔧 Reference
 
 ### The stack
 
@@ -252,7 +252,7 @@ mlops-for-data-scientists/
 └── static/                     # the diagrams on this page
 ```
 
-## About the author
+## 👋 About the author
 
 **Hi, I'm [Andres Vourakis](https://www.linkedin.com/in/andresvourakis/).**
 Data Scientist at Spotify (Consultant) and founder of Future Proof Data Science, with 8+ years in tech and applied AI/ML.
@@ -269,6 +269,6 @@ My goal is to keep it completely free, because I think a lot of data scientists 
 
 If you would rather go further with support, the [ML in Production bootcamp](https://futureproofds.com/ml-in-production?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=mlops_for_data_scientists) is where you build the full system live, with mentorship when you get stuck, the accountability to keep moving, and a community of peers building alongside you.
 
-## License
+## 📄 License
 
 MIT License. See [LICENSE](LICENSE) for details.
