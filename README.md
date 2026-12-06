@@ -25,7 +25,9 @@ Each part has a written lesson and working code in this repo. Read the lesson, t
 
 ## Why this course exists
 
-Hiring is shifting toward production skills, not just modeling. [45% of Data Scientist roles now demand production skills](https://ai-in-ds.streamlit.app/) (6k+ postings, 2025 to 2026), and it is written straight into the job descriptions:
+Building a model is the part most data scientists already know how to do. What's harder to learn is everything around it: how the model gets served, how it gets deployed, and how you know when it has stopped working.
+
+The job market has caught up with that. Across 6k+ data scientist job postings from 2025 to 2026, [45% ask for production skills](https://ai-in-ds.streamlit.app/), and you can read it in the postings themselves:
 
 > "Own the full model lifecycle... refusing a 'build and forget' mentality."
 > [Lyft, Senior Data Scientist posting](https://archive.ph/WIWuH)
@@ -36,9 +38,7 @@ Hiring is shifting toward production skills, not just modeling. [45% of Data Sci
 > "Deploy, maintain and monitor models in production."
 > [Robinhood, Staff Data Scientist, ML posting](https://archive.ph/dLq8u)
 
-Most data scientists can build models, but can't structure, deploy, and monitor them. And most MLOps content was built for engineers. Almost none of it teaches you what a data scientist needs to take a model end-to-end.
-
-That gap is why I built this course. More about me [below](#about-the-author).
+Most of us learn this side of the work on the job, usually after something has gone wrong. I built this mini course so you can learn it before that. More about me [below](#about-the-author).
 
 ## Who this is for
 
@@ -276,15 +276,15 @@ mlops-for-data-scientists/
 <img src="static/andres-vourakis.jpg" alt="Andres Vourakis" width="120" align="left">
 
 **Hi, I'm [Andres Vourakis](https://www.linkedin.com/in/andresvourakis/).**
-Senior Data Scientist @ Nextory, with 8+ years in tech and applied AI/ML.
+Data Scientist at Spotify (Consultant), founder of Future Proof Data Science, with 8+ years in tech and applied AI/ML.
 
 <br clear="left">
 
-For most of my career, the hard part was never the modeling. It was everything after: getting a model out of my notebook and into production where people could actually use it.
+I studied computer science with a focus on machine learning, started out as a data analyst, and moved into data science from there. I have also worked as a hiring manager.
 
-I learned that side the hard way, on real systems at real companies: structuring projects, wrapping models in services, containerizing them, automating deployments, and keeping an eye on them once they were live. Since then I've shipped ML and AI systems to production.
+Over the past few years my work has shifted from building models to building the systems around them. Getting a model out of a notebook and into production was the part nobody taught me, so I learned it on real systems, one mistake at a time. This mini course is the map I wish I'd had.
 
-This free course is the map I wish someone had handed me when I started.
+Today I split my time between consulting, teaching data scientists to ship ML and build AI workflows, and writing about what I'm building for 50K+ followers on LinkedIn.
 
 If you'd rather do this end to end with support and feedback, take a look at the [ML in Production bootcamp](https://futureproofds.com/ml-in-production?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=mlops_for_data_scientists).
 
