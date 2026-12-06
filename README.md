@@ -23,6 +23,23 @@ Most ML courses stop at the trained model. These five parts pick up there: struc
 
 Each part has a written lesson and working code in this repo. Read the lesson, then run the code for that part.
 
+## Why this course exists
+
+Hiring is shifting toward production skills, not just modeling. [45% of Data Scientist roles now demand production skills](https://ai-in-ds.streamlit.app/) (6k+ postings, 2025 to 2026), and it is written straight into the job descriptions:
+
+> "Own the full model lifecycle... refusing a 'build and forget' mentality."
+> [Lyft, Senior Data Scientist posting](https://archive.ph/WIWuH)
+
+> "Lead the full modeling lifecycle end to end: problem framing, feature engineering, model development, experimentation, deployment, monitoring/drift detection, and explainability."
+> [Pinterest, Staff Data Scientist posting](https://archive.ph/KZ7G3)
+
+> "Deploy, maintain and monitor models in production."
+> [Robinhood, Staff Data Scientist, ML posting](https://archive.ph/dLq8u)
+
+Most data scientists can build models, but can't structure, deploy, and monitor them. And most MLOps content was built for engineers. Almost none of it teaches you what a data scientist needs to take a model end-to-end.
+
+That gap is why I built this course. More about me [below](#about-the-author).
+
 ## Who this is for
 
 - You can train a solid model, but you freeze the moment someone says "now ship it."
@@ -254,9 +271,20 @@ mlops-for-data-scientists/
 
 **This course is free.** The lessons are open to read, and every part runs on your own laptop. GitHub Actions is free for public repos.
 
-## Author
+## About the author
 
-By [Andres Vourakis](https://www.linkedin.com/in/andresvourakis/), Senior Data Scientist · 8+ years building data products.
+<img src="static/andres-vourakis.jpg" alt="Andres Vourakis" width="120" align="left">
+
+**Hi, I'm [Andres Vourakis](https://www.linkedin.com/in/andresvourakis/).**
+Senior Data Scientist @ Nextory, with 8+ years in tech and applied AI/ML.
+
+<br clear="left">
+
+For most of my career, the hard part was never the modeling. It was everything after: getting a model out of my notebook and into production where people could actually use it.
+
+I learned that side the hard way, on real systems at real companies: structuring projects, wrapping models in services, containerizing them, automating deployments, and keeping an eye on them once they were live. Since then I've shipped ML and AI systems to production.
+
+This free course is the map I wish someone had handed me when I started.
 
 If you'd rather do this end to end with support and feedback, take a look at the [ML in Production bootcamp](https://futureproofds.com/ml-in-production?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=mlops_for_data_scientists).
 
