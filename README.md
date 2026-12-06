@@ -19,26 +19,11 @@
 
 ## About this course
 
-Most ML courses stop at the trained model. These five parts pick up there: structuring the project, serving it, tracking runs, automating deploys, and watching it once real traffic hits.
-
-Each part has a written lesson and working code in this repo. Read the lesson, then run the code for that part.
-
-## Why this course exists
-
 Building a model is the part most data scientists already know how to do. What's harder to learn is everything around it: how the model gets served, how it gets deployed, and how you know when it has stopped working.
 
-The job market has caught up with that. Across 6k+ data scientist job postings from 2025 to 2026, [45% ask for production skills](https://ai-in-ds.streamlit.app/), and you can read it in the postings themselves:
+The job market now asks for that side of the work. Across 6k+ data scientist job postings from 2025 to 2026, [45% ask for production skills](https://ai-in-ds.streamlit.app/). Most ML courses stop at the trained model, and most MLOps content was built for engineers.
 
-> "Own the full model lifecycle... refusing a 'build and forget' mentality."
-> [Lyft, Senior Data Scientist posting](https://archive.ph/WIWuH)
-
-> "Lead the full modeling lifecycle end to end: problem framing, feature engineering, model development, experimentation, deployment, monitoring/drift detection, and explainability."
-> [Pinterest, Staff Data Scientist posting](https://archive.ph/KZ7G3)
-
-> "Deploy, maintain and monitor models in production."
-> [Robinhood, Staff Data Scientist, ML posting](https://archive.ph/dLq8u)
-
-Most of us learn this side of the work on the job, usually after something has gone wrong. I built this mini course so you can learn it before that. More about me [below](#about-the-author).
+That gap is why [I](#about-the-author) built this mini course. Its five parts pick up where the model ends: structuring the project, serving it, tracking runs, automating deploys, and watching it once real traffic hits. Each part has a written lesson and working code in this repo. Read the lesson, then run the code for that part.
 
 ## Who this is for
 
