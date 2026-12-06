@@ -16,7 +16,7 @@
 
 <p align="center">
   <a href="#course-path">
-    <img src="static/course-banner.png" alt="MLOps for Data Scientists: a five-part pipeline from project structure to production monitoring" width="800">
+    <img src="static/course-architecture.png" alt="MLOps for Data Scientists architecture: a structured ML project on your laptop logs training runs to an MLflow model registry, a GitHub Actions CI/CD pipeline tests, builds and deploys a container image, a FastAPI prediction service runs in production, and an Evidently drift report feeds back into retraining or rolling back the champion model" width="900">
   </a>
 </p>
 
@@ -33,13 +33,6 @@ Each part has a written lesson and working code in this repo. Read the lesson, t
 - **Part 3:** tracked training runs with MLflow, and a model registry to promote or roll back versions.
 - **Part 4:** a CI/CD pipeline with GitHub Actions that tests, builds and deploys automatically.
 - **Part 5:** drift detection with Evidently, and a plan to retrain or roll back when quality slips.
-
-## How the five parts fit together
-
-<p align="center">
-  <img src="static/how-the-parts-fit-together.png" alt="Architecture: a structured ML project logs training runs to MLflow, a FastAPI service in Docker loads the champion model, a GitHub Actions pipeline tests, builds and deploys it, and drift detection feeds back into promoting or rolling back a model version" width="900">
-</p>
-<p align="center"><em>Structure the project, serve the model, track every run, automate the rollout, then watch it in production.</em></p>
 
 ## Course path
 
