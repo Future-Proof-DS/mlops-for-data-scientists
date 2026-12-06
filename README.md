@@ -21,7 +21,7 @@
 
 Building a model is the part most data scientists already know how to do. What's harder to learn is everything around it: how the model gets served, how it gets deployed, and how you know when it has stopped working.
 
-The job market now asks for that side of the work. Across 6k+ data scientist job postings from 2025 to 2026, [45% ask for production skills](https://ai-in-ds.streamlit.app/). Most ML courses stop at the trained model, and most MLOps content was built for engineers.
+The job market now asks for that side of the work. Across 9k+ data scientist job postings from 2025 to 2026, 45% ask for production skills. Most ML courses stop at the trained model, and most MLOps content was built for engineers.
 
 That gap is why [I](#about-the-author) built this mini course. Its five parts pick up where the model ends: structuring the project, serving it, tracking runs, automating deploys, and watching it once real traffic hits. Each part has a written lesson and working code in this repo. Read the lesson, then run the code for that part.
 
