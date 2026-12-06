@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://futureproofds.com/blog/mlops-for-data-scientists?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=mlops_for_data_scientists">
+  <a href="#course-path">
     <img src="static/course-banner.png" alt="MLOps for Data Scientists: a five-part pipeline from project structure to production monitoring" width="800">
   </a>
 </p>
@@ -24,7 +24,7 @@
 
 Most ML courses stop at the trained model. These five parts pick up there: structuring the project, serving it, tracking runs, automating deploys, and watching it once real traffic hits.
 
-Each part has a written lesson on [futureproofds.com](https://futureproofds.com/blog/mlops-for-data-scientists?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=mlops_for_data_scientists) and working code in this repo. Read the lesson, then run the code for that part.
+Each part has a written lesson and working code in this repo. Read the lesson, then run the code for that part. The [course path](#course-path) below links both.
 
 ### What you'll build
 
