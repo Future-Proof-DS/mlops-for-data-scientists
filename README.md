@@ -180,7 +180,7 @@ uv run scripts/predict.py
 - Adding CD, and triggering a deploy when a model gets promoted
 
 <p align="center">
-  <img src="static/part-4-cicd-pipeline.png" alt="The CI/CD pipeline: test, then build, then deploy" width="800">
+  <img src="static/part-4-cicd-pipeline.png" alt="The CI/CD pipeline for ML: test, build and deploy, with what each job catches and what it runs. Test and build run on pull requests and main, deploy on main only." width="800">
 </p>
 
 ### In this folder
