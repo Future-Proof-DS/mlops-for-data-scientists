@@ -32,7 +32,7 @@ That gap is why [I](#-about-the-author) built this mini course. Its five parts p
 - You keep hearing "MLOps," "Docker," "CI/CD," and "drift," and want to see how they fit together, with the code to match.
 - You want the part of the job that makes you harder to replace: owning the model past the deploy step.
 
-## 🗺️ Course path
+## 🧭 Course path
 
 | Part | Topic | Lesson | Code |
 |------|-------|--------|------|
@@ -168,7 +168,7 @@ uv run scripts/predict.py
 
 ---
 
-## ⚙️ Part 4: CI/CD for machine learning with GitHub Actions
+## 🔁 Part 4: CI/CD for machine learning with GitHub Actions
 
 **Building on Parts 2 and 3:** build a CI/CD pipeline with GitHub Actions that tests, builds, and deploys automatically, even when a new model is promoted.
 
