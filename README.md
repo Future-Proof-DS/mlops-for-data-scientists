@@ -1,6 +1,5 @@
 <div align="center">
   <h1>MLOps for Data Scientists</h1>
-  <h3>From "it works in my notebook" to "it runs reliably in production," in five parts.</h3>
   <p>A free, hands-on MLOps mini course for data scientists. Five parts with working code: project structure with uv, model serving with FastAPI + Docker, experiment tracking with MLflow, CI/CD with GitHub Actions, and model monitoring with Evidently.</p>
 </div>
 
@@ -15,9 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="#course-path">
-    <img src="static/course-architecture.png" alt="MLOps for Data Scientists, a free mini course in 5 parts. Architecture: a structured ML project on your laptop logs training runs to an MLflow model registry, a GitHub Actions CI/CD pipeline tests, builds and deploys a container image, a FastAPI prediction service runs in production, and an Evidently drift report feeds back into retraining or rolling back the champion model. Solid boxes are built in the course, dashed ones are the production step the lessons explain." width="900">
-  </a>
+  <img src="static/course-architecture.png" alt="MLOps for Data Scientists, a free mini course in 5 parts. Architecture: a structured ML project on your laptop logs training runs to an MLflow model registry, a GitHub Actions CI/CD pipeline tests, builds and deploys a container image, a FastAPI prediction service runs in production, and an Evidently drift report feeds back into retraining or rolling back the champion model. Solid boxes are built in the course, dashed ones are the production step the lessons explain." width="900">
 </p>
 
 ## About this course
@@ -26,23 +23,22 @@ Most ML courses stop at the trained model. These five parts pick up there: struc
 
 Each part has a written lesson and working code in this repo. Read the lesson, then run the code for that part.
 
-### What you'll build
+## Who this is for
 
-- **Part 1:** a project structure that can reach production, with locked dependencies and an isolated environment (uv).
-- **Part 2:** a FastAPI service that serves your model, packaged with Docker.
-- **Part 3:** tracked training runs with MLflow, and a model registry to promote or roll back versions.
-- **Part 4:** a CI/CD pipeline with GitHub Actions that tests, builds and deploys automatically.
-- **Part 5:** drift detection with Evidently, and a plan to retrain or roll back when quality slips.
+- You can train a solid model, but you freeze the moment someone says "now ship it."
+- You want to get models out of the notebook the right way, into something another system can actually call.
+- You keep hearing "MLOps," "Docker," "CI/CD," and "drift," and want to see how they fit together, with the code to match.
+- You want the part of the job that makes you harder to replace: owning the model past the deploy step.
 
 ## Course path
 
 | Part | Topic | Lesson | Code |
 |------|-------|--------|------|
-| **Part 1** | ML project structure and environments with uv | [Notebooks Don't Ship: How to Structure Your ML Project So It Can Reach Production](https://futureproofds.com/blog/mlops-for-data-scientists/1-notebooks-dont-ship?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=mlops_for_data_scientists) | [part-1-project-structure](part-1-project-structure) |
-| **Part 2** | Model serving with FastAPI + Docker | [How to Actually Ship Your Model: FastAPI + Docker for Data Scientists](https://futureproofds.com/blog/mlops-for-data-scientists/2-ship-with-fastapi-docker?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=mlops_for_data_scientists) | [part-2-fastapi-docker](part-2-fastapi-docker) |
-| **Part 3** | Experiment tracking and model registry with MLflow | [Your Future Self Needs to Reproduce This: Experiment Tracking with MLflow](https://futureproofds.com/blog/mlops-for-data-scientists/3-experiment-tracking-mlflow?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=mlops_for_data_scientists) | [part-3-mlflow](part-3-mlflow) |
-| **Part 4** | CI/CD for machine learning with GitHub Actions | [Deployment Isn't a Moment, It's a Pipeline: Automating Your ML Rollouts](https://futureproofds.com/blog/mlops-for-data-scientists/4-cicd-for-ml?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=mlops_for_data_scientists) | [part-4-cicd](part-4-cicd) |
-| **Part 5** | Model monitoring and data drift with Evidently | [How to Know If Your Deployed Model Is Actually Still Working](https://futureproofds.com/blog/mlops-for-data-scientists/5-monitoring-in-production?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=mlops_for_data_scientists) | [part-5-monitoring](part-5-monitoring) |
+| [**Part 1**](#part-1-ml-project-structure-with-uv) | ML project structure and environments with uv | [Notebooks Don't Ship: How to Structure Your ML Project So It Can Reach Production](https://futureproofds.com/blog/mlops-for-data-scientists/1-notebooks-dont-ship?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=mlops_for_data_scientists) | [part-1-project-structure](part-1-project-structure) |
+| [**Part 2**](#part-2-model-serving-with-fastapi--docker) | Model serving with FastAPI + Docker | [How to Actually Ship Your Model: FastAPI + Docker for Data Scientists](https://futureproofds.com/blog/mlops-for-data-scientists/2-ship-with-fastapi-docker?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=mlops_for_data_scientists) | [part-2-fastapi-docker](part-2-fastapi-docker) |
+| [**Part 3**](#part-3-experiment-tracking-and-model-registry-with-mlflow) | Experiment tracking and model registry with MLflow | [Your Future Self Needs to Reproduce This: Experiment Tracking with MLflow](https://futureproofds.com/blog/mlops-for-data-scientists/3-experiment-tracking-mlflow?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=mlops_for_data_scientists) | [part-3-mlflow](part-3-mlflow) |
+| [**Part 4**](#part-4-cicd-for-machine-learning-with-github-actions) | CI/CD for machine learning with GitHub Actions | [Deployment Isn't a Moment, It's a Pipeline: Automating Your ML Rollouts](https://futureproofds.com/blog/mlops-for-data-scientists/4-cicd-for-ml?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=mlops_for_data_scientists) | [part-4-cicd](part-4-cicd) |
+| [**Part 5**](#part-5-model-monitoring-and-data-drift-detection) | Model monitoring and data drift with Evidently | [How to Know If Your Deployed Model Is Actually Still Working](https://futureproofds.com/blog/mlops-for-data-scientists/5-monitoring-in-production?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=mlops_for_data_scientists) | [part-5-monitoring](part-5-monitoring) |
 
 ## Quick start
 
@@ -61,7 +57,7 @@ git clone https://github.com/Future-Proof-DS/mlops-for-data-scientists.git
 cd mlops-for-data-scientists
 
 # 2. Enter the part you are working on
-cd part-2-fastapi-docker
+cd part-1-project-structure
 
 # 3. Install its dependencies
 uv sync
@@ -115,10 +111,6 @@ uv run ruff check .
 
 <p align="center">
   <img src="static/part-2-fastapi-endpoints.webp" alt="FastAPI endpoints, the big picture: a client sends a request, FastAPI runs your model and returns a response" width="800">
-</p>
-
-<p align="center">
-  <img src="static/part-2-docker.webp" alt="A Dockerfile is built into an image, and the image is run as a container" width="800">
 </p>
 
 ### In this folder
@@ -257,13 +249,6 @@ mlops-for-data-scientists/
 ├── .github/workflows/          # the pipelines for Parts 1 and 4
 └── static/                     # the diagrams on this page
 ```
-
-## Who this is for
-
-- You can train a solid model, but you freeze the moment someone says "now ship it."
-- You want to get models out of the notebook the right way, into something another system can actually call.
-- You keep hearing "MLOps," "Docker," "CI/CD," and "drift," and want to see how they fit together, with the code to match.
-- You want the part of the job that makes you harder to replace: owning the model past the deploy step.
 
 ## Cost
 
