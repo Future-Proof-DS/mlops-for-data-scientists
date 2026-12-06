@@ -267,26 +267,28 @@ mlops-for-data-scientists/
 └── static/                     # the diagrams on this page
 ```
 
-## Cost
+## This course is free
 
-**This course is free.** The lessons are open to read, and every part runs on your own laptop. GitHub Actions is free for public repos.
+Everything here is free: the lessons, the code and the diagrams. Go through it at your own pace, on your own or with a few colleagues. Every part runs on your own laptop.
+
+My goal is to keep it completely free, because I think a lot of data scientists would benefit from it. Nothing is held back.
+
+If you would rather go further with support, the [ML in Production bootcamp](https://futureproofds.com/ml-in-production?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=mlops_for_data_scientists) is where you build the full system live, with mentorship when you get stuck, the accountability to keep moving, and a community of peers building alongside you.
 
 ## About the author
 
 <img src="static/andres-vourakis.jpg" alt="Andres Vourakis" width="120" align="left">
 
 **Hi, I'm [Andres Vourakis](https://www.linkedin.com/in/andresvourakis/).**
-Data Scientist at Spotify (Consultant), founder of Future Proof Data Science, with 8+ years in tech and applied AI/ML.
+Data Scientist at Spotify (Consultant) and founder of Future Proof Data Science, with 8+ years in tech and applied AI/ML.
 
 <br clear="left">
 
-I studied computer science with a focus on machine learning, started out as a data analyst, and moved into data science from there. I have also worked as a hiring manager.
+For most of my career, the hard part was never the modeling. It was everything after: getting a model out of my notebook and into production where people could actually use it.
 
-Over the past few years my work has shifted from building models to building the systems around them. Getting a model out of a notebook and into production was the part nobody taught me, so I learned it on real systems, one mistake at a time. This mini course is the map I wish I'd had.
+I learned that side the hard way, on real systems at real companies: structuring projects, wrapping models in services, containerizing them, automating deployments, and keeping an eye on them once they were live. Since then I've shipped ML and AI systems to production.
 
-Today I split my time between consulting, teaching data scientists to ship ML and build AI workflows, and writing about what I'm building for 50K+ followers on LinkedIn.
-
-If you'd rather do this end to end with support and feedback, take a look at the [ML in Production bootcamp](https://futureproofds.com/ml-in-production?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=mlops_for_data_scientists).
+This free course is the map I wish someone had handed me when I started.
 
 ## License
 
