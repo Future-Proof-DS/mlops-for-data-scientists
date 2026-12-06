@@ -271,7 +271,7 @@ mlops-for-data-scientists/
 
 Everything here is free: the lessons, the code and the diagrams. Go through it at your own pace, on your own or with a few colleagues. Every part runs on your own laptop.
 
-My goal is to keep it completely free, because I think a lot of data scientists would benefit from it. Nothing is held back.
+My goal is to keep it completely free, because I think a lot of data scientists would benefit from it.
 
 If you would rather go further with support, the [ML in Production bootcamp](https://futureproofds.com/ml-in-production?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=mlops_for_data_scientists) is where you build the full system live, with mentorship when you get stuck, the accountability to keep moving, and a community of peers building alongside you.
 
