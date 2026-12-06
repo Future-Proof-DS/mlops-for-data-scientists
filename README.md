@@ -16,7 +16,7 @@
 
 <p align="center">
   <a href="#course-path">
-    <img src="static/course-architecture.png" alt="MLOps for Data Scientists architecture: a structured ML project on your laptop logs training runs to an MLflow model registry, a GitHub Actions CI/CD pipeline tests, builds and deploys a container image, a FastAPI prediction service runs in production, and an Evidently drift report feeds back into retraining or rolling back the champion model" width="900">
+    <img src="static/course-architecture.png" alt="MLOps for Data Scientists, a free mini course in 5 parts. Architecture: a structured ML project on your laptop logs training runs to an MLflow model registry, a GitHub Actions CI/CD pipeline tests, builds and deploys a container image, a FastAPI prediction service runs in production, and an Evidently drift report feeds back into retraining or rolling back the champion model. Solid boxes are built in the course, dashed ones are the production step the lessons explain." width="900">
   </a>
 </p>
 
