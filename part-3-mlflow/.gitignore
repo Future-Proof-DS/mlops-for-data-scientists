@@ -1,0 +1,14 @@
+# Virtual environment (uv)
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# MLflow local tracking + registry store (recreated when you run the scripts)
+mlflow.db
+mlruns/
+mlartifacts/
+
+# Model artifacts
+*.pkl

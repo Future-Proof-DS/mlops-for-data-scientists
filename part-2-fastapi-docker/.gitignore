@@ -1,0 +1,9 @@
+# Virtual environment (uv)
+.venv/
+
+# Generated model artifact, recreated by scripts/train_model.py
+models/*.pkl
+
+# Python
+__pycache__/
+*.pyc

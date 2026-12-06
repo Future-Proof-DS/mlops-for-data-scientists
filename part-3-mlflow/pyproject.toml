@@ -1,0 +1,28 @@
+[project]
+name = "mlops-mlflow-for-data-scientists"
+version = "0.1.0"
+description = "Track experiments and manage model versions with MLflow. Companion to Part 3 of the MLOps for Data Scientists course."
+requires-python = ">=3.10"
+dependencies = [
+    "mlflow>=2.9",
+    "scikit-learn>=1.5",
+    "pandas>=2.2",
+    "numpy>=2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff>=0.6",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+# The "src layout": the package lives under src/, so it must be
+# installed to import it (uv does this for you on `uv sync`/`uv run`).
+[tool.hatch.build.targets.wheel]
+packages = ["src/my_ml_project"]
+
+[tool.ruff]
+line-length = 100

@@ -1,0 +1,29 @@
+# The ML-specific half of CI/CD: redeploy when a new champion model is promoted
+# in your MLflow registry, no code change required.
+#
+# It runs on a custom "model-promoted" event that you fire from your promotion
+# step, for example:
+#
+#   curl -X POST \
+#     -H "Authorization: token $GITHUB_TOKEN" \
+#     https://api.github.com/repos/OWNER/REPO/dispatches \
+#     -d '{"event_type": "model-promoted"}'
+#
+# Like the deploy job in part-4-ci.yml, the deploy step here is a placeholder so nothing
+# fails without secrets. Swap in your real redeploy command.
+name: Deploy on model promotion
+
+on:
+  repository_dispatch:
+    types: [model-promoted]
+
+jobs:
+  redeploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Redeploy the champion (placeholder)
+        run: |
+          echo "A new model was promoted to @champion. Redeploying the service."
+          echo "The same deploy logic as part-4-ci.yml runs here, no code change needed."

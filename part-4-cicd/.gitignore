@@ -1,0 +1,9 @@
+# Virtual environment (uv)
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Model artifact, recreated by scripts/train_model.py (and in the Docker build)
+models/*.pkl
