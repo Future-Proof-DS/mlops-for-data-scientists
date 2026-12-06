@@ -252,14 +252,6 @@ mlops-for-data-scientists/
 └── static/                     # the diagrams on this page
 ```
 
-## This course is free
-
-Everything here is free: the lessons, the code and the diagrams. Go through it at your own pace, on your own or with a few colleagues. Every part runs on your own laptop.
-
-My goal is to keep it completely free, because I think a lot of data scientists would benefit from it.
-
-If you would rather go further with support, the [ML in Production bootcamp](https://futureproofds.com/ml-in-production?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=mlops_for_data_scientists) is where you build the full system live, with mentorship when you get stuck, the accountability to keep moving, and a community of peers building alongside you.
-
 ## About the author
 
 **Hi, I'm [Andres Vourakis](https://www.linkedin.com/in/andresvourakis/).**
@@ -270,6 +262,12 @@ For most of my career, the hard part was never the modeling. It was everything a
 I learned that side the hard way, on real systems at real companies: structuring projects, wrapping models in services, containerizing them, automating deployments, and keeping an eye on them once they were live. Since then I've shipped ML and AI systems to production.
 
 This free course is the map I wish someone had handed me when I started.
+
+Everything here is free: the lessons, the code and the diagrams. Go through it at your own pace, on your own or with a few colleagues. Every part runs on your own laptop.
+
+My goal is to keep it completely free, because I think a lot of data scientists would benefit from it.
+
+If you would rather go further with support, the [ML in Production bootcamp](https://futureproofds.com/ml-in-production?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=mlops_for_data_scientists) is where you build the full system live, with mentorship when you get stuck, the accountability to keep moving, and a community of peers building alongside you.
 
 ## License
 
