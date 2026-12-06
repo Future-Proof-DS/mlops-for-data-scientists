@@ -277,12 +277,8 @@ If you would rather go further with support, the [ML in Production bootcamp](htt
 
 ## About the author
 
-<img src="static/andres-vourakis.jpg" alt="Andres Vourakis" width="120" align="left">
-
 **Hi, I'm [Andres Vourakis](https://www.linkedin.com/in/andresvourakis/).**
 Data Scientist at Spotify (Consultant) and founder of Future Proof Data Science, with 8+ years in tech and applied AI/ML.
-
-<br clear="left">
 
 For most of my career, the hard part was never the modeling. It was everything after: getting a model out of my notebook and into production where people could actually use it.
 
