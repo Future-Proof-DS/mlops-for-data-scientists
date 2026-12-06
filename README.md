@@ -24,7 +24,7 @@
 
 Most ML courses stop at the trained model. These five parts pick up there: structuring the project, serving it, tracking runs, automating deploys, and watching it once real traffic hits.
 
-Each part has a written lesson and working code in this repo. Read the lesson, then run the code for that part. The [course path](#course-path) below links both.
+Each part has a written lesson and working code in this repo. Read the lesson, then run the code for that part.
 
 ### What you'll build
 
