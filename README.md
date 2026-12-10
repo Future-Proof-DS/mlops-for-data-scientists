@@ -25,6 +25,8 @@ The job market now asks for that side of the work. Across 9k+ data scientist [jo
 
 That gap is why I built this mini course. Its five parts pick up where the model ends: structuring the project, serving it, tracking runs, automating deploys, and watching it once real traffic hits. Each part has a written lesson and working code in this repo. Read the lesson, then run the code for that part.
 
+Everything runs locally, so you can follow along for free. The lessons explain where the cloud comes in when you deploy for real.
+
 ## 🎯 Who this is for
 
 - You can train a solid model, but you freeze the moment someone says "now ship it."
