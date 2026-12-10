@@ -15,7 +15,8 @@ One notebook, `monitoring_and_drift_detection.ipynb`. It simulates a churn model
 With [uv](https://docs.astral.sh/uv/), from this folder:
 
 ```bash
-uv run --with jupyter --with evidently --with pip jupyter lab monitoring_and_drift_detection.ipynb
+uv sync
+uv run jupyter lab monitoring_and_drift_detection.ipynb
 ```
 
-Then run the cells top to bottom. The notebook's first cell runs `pip install evidently`; `--with pip` keeps that install inside the same throwaway environment.
+Then run the cells top to bottom. The first cell installs Evidently in Colab only. Locally, `uv sync` has already installed it.

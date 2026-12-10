@@ -1,0 +1,17 @@
+[project]
+name = "mlops-monitoring-for-data-scientists"
+version = "0.1.0"
+description = "Detect data and prediction drift with Evidently. Companion to Part 5 of the MLOps for Data Scientists course."
+requires-python = ">=3.12"
+dependencies = [
+    "evidently>=0.7,<0.8",
+    # Evidently 0.7 does not run on pandas 3 yet.
+    "pandas>=2.2,<3",
+    "numpy>=2.0",
+]
+
+[dependency-groups]
+# Jupyter runs the notebook. `uv sync` installs this group by default.
+dev = [
+    "jupyter>=1.0",
+]
